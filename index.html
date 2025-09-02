@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Immersive Lottie Animation</title>
+<style>
+  html, body {
+    margin: 0;
+    padding: 0;
+    width: 100%;
+    height: 100%;
+    overflow: hidden;
+    background: url('https://storage.googleapis.com/glide-prod.appspot.com/uploads-v2/n9Cajf1I8WqZMCAGFAN3/pub/d0PZFYM7tMSEPzwWCK63.png') no-repeat center center;
+    background-size: cover;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+
+  dotlottie-wc {
+    width: 60%; /* makes animation scale with screen */
+    max-width: 600px;
+    height: auto;
+    /* gives floating/cinematic effect */
+    box-shadow: 0 0 80px rgba(255, 255, 255, 0.3), 0 0 150px rgba(128, 0, 255, 0.4);
+    border-radius: 20px;
+    backdrop-filter: blur(5px);
+    animation: float 6s ease-in-out infinite;
+  }
+
+  @keyframes float {
+    0% { transform: translateY(0px) rotate(0deg); }
+    50% { transform: translateY(-15px) rotate(2deg); }
+    100% { transform: translateY(0px) rotate(0deg); }
+  }
+</style>
+</head>
+<body>
+<script src="https://unpkg.com/@lottiefiles/dotlottie-wc@0.6.2/dist/dotlottie-wc.js" type="module"></script>
+<dotlottie-wc src="https://lottie.host/fc4fec81-5e74-4d87-9910-cc79d54c6aca/Mwn2ZzzbdL.lottie" autoplay loop speed="1"></dotlottie-wc>
+</body>
+</html>
